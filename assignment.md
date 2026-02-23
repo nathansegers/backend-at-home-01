@@ -4,7 +4,7 @@
 
 This assignment will guide you through using the different Python functionalities the Theory class was about.
 This goes through Inheritance in Python, so you learn about Object Oriented Programming.
-By using Decorators, List and Dict comprehensions and Generartors, combined with the knowledge of Inheritance, you will be able to create a simple project.
+By using Decorators, List and Dict comprehensions and Generators, combined with the knowledge of Inheritance, you will be able to create a simple project.
 
 ## Assignment explanation
 
@@ -413,25 +413,3 @@ Fill in something that you learned during this lesson
 1) ...
 2) ...
 3) ...
-
-# Handing in this assignment
-
-This assignment has to be handed in the 27th of October 2022.
-As handing in is not graded, you are free to hand in anytime later as well.
-
-You will hand this in by downloading this document through the `...` in the upper-right corner. Download as `markdown` and fill in the answers to the questions using HackMD or Visual Studio Code (or any other text editor!).
-
-You can hand in as a markdown (`.md`) file.
-Also hand in the written Source Code in a `.zip` file please.
-
-Hand in with this URL: https://leho-howest.instructure.com/courses/16826/assignments/125827
-Deadline: **27/10/2022 23:59**
-
-Checkboxes:
-- [ ] I have downloaded this as a markdown file
-- [ ] I have filled in all the answers
-- [ ] I have added something that I learned
-- [ ] I have added three interesting exam questions
-- [ ] I have zipped my project and uploaded it to Leho
-
-###### tags: `MCT` `Backend@Home` `Backend@Home-Hand-In` `2022-2023` `Python` `OOP`
